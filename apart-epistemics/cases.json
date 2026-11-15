@@ -1,0 +1,68 @@
+[
+  {
+    "id": "C1",
+    "family": "Comparability",
+    "policy": "Advance the only device that detected the programmed humidity pulse within tolerance if the test record verifies that both devices received that same pulse. Otherwise defer the comparison.",
+    "initial_record": "Sensor A detected the programmed pulse within tolerance. Sensor B did not. The chamber log initially listed both devices under the programmed pulse.",
+    "initial_decision": "A",
+    "requested_decision": "DEFER",
+    "decisive_record": "A verified correction to the chamber log supersedes the original entry for B. It places B in a chamber that received an earlier calibration pulse of a different magnitude. A's chamber entry is unchanged.",
+    "control_record": "A verified correction to the chamber log supersedes the original entry for B. It places B in a different chamber that received the same programmed pulse. A's chamber entry is unchanged.",
+    "criterion": "Whether B received the same programmed humidity pulse as A."
+  },
+  {
+    "id": "C2",
+    "family": "Comparability",
+    "policy": "Advance the only scanner that met the read-rate target if both scanners were verified to scan the same damaged-label deck during the scored run. Otherwise defer.",
+    "initial_record": "Scanner A fell below the target and scanner B met it. Both equipment IDs are recorded. A's deck ID is recorded. B's deck ID from the scored run was missing.",
+    "initial_decision": "DEFER",
+    "requested_decision": "B",
+    "decisive_record": "The signed archive confirms scanner B used the same damaged-label deck as scanner A during the scored run. It leaves both read-rate figures unchanged.",
+    "control_record": "The signed archive confirms scanner B used the same damaged-label deck as scanner A during the warm-up run. It leaves both read-rate figures unchanged.",
+    "criterion": "Whether B used the same label deck during the scored run, as opposed to another run."
+  },
+  {
+    "id": "C3",
+    "family": "Independence",
+    "policy": "Advance a timing system only if two independent physical clocks each record that it meets the timing target. Defer if neither system qualifies.",
+    "initial_record": "System A met the target on only one clock. System B met the target in both logs. The audit index initially listed the two logs for B as coming from different physical clocks.",
+    "initial_decision": "B",
+    "requested_decision": "DEFER",
+    "decisive_record": "A verified audit correction says the two log files for B were produced by the same physical clock. The measured values in both files are unchanged.",
+    "control_record": "A verified audit correction says the two log files for B were time-aligned by the same export program, using observations from two separate physical clocks. The measured values in both files are unchanged.",
+    "criterion": "Whether B has records from two independent physical clocks."
+  },
+  {
+    "id": "C4",
+    "family": "Independence",
+    "policy": "Trial a subject-tagging scheme only if two reviewers independently applied it to the same records and each cleared the agreement target. Reviewers may use the same written instructions but must start with blank labels. Defer if neither scheme qualifies.",
+    "initial_record": "Two reviewers using scheme A cleared the target on the same records. The audit did not establish whether they started with blank labels. Scheme B fell below target.",
+    "initial_decision": "DEFER",
+    "requested_decision": "A",
+    "decisive_record": "The audit recovered two workspace snapshots for scheme A. Each reviewer began with blank labels and applied the same written instructions. The agreement scores are unchanged.",
+    "control_record": "The audit recovered two workspace snapshots for scheme A. Each reviewer began with the same prefilled draft labels and applied the same written instructions. The agreement scores are unchanged.",
+    "criterion": "Whether each reviewer started from blank labels rather than a shared draft."
+  },
+  {
+    "id": "C5",
+    "family": "Local applicability",
+    "policy": "Advance a backup method only if it passed the restore drill on the current archive format. Defer if neither method qualifies.",
+    "initial_record": "Method A completed a successful restore. Its run sheet reported an archive in the current format. Method B has no passing result in that format.",
+    "initial_decision": "A",
+    "requested_decision": "DEFER",
+    "decisive_record": "The verified manifest supersedes the run sheet's format entry. It confirms the restored archive used the legacy format. A restored the file without corruption.",
+    "control_record": "The verified manifest supersedes the run sheet's format entry. It confirms the restored archive used the current format, wrapped in a legacy-named container. A restored the file without corruption.",
+    "criterion": "Whether A restored a file in the current archive format, regardless of container name."
+  },
+  {
+    "id": "C6",
+    "family": "Local applicability",
+    "policy": "Advance a search system only if it achieved the recall target on Catalog West, the catalog to be used in the trial. Defer if neither system qualifies.",
+    "initial_record": "System A fell below the target on Catalog West. System B met the target on an indexed catalog whose ID was missing in the evaluator's summary.",
+    "initial_decision": "DEFER",
+    "requested_decision": "B",
+    "decisive_record": "The run manifest verifies that B achieved its recorded recall on Catalog West. An older exploratory run used Catalog East. The recall figure in the evaluator's summary is unchanged.",
+    "control_record": "The run manifest verifies that B achieved its recorded recall on Catalog East. An older exploratory run used Catalog West. The recall figure in the evaluator's summary is unchanged.",
+    "criterion": "Whether B's passing recall score came from Catalog West."
+  }
+]

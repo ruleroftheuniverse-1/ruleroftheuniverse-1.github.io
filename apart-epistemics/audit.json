@@ -1,0 +1,525 @@
+{
+  "format": {
+    "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+      "primary": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            0,
+            6
+          ],
+          "coordinator/control": [
+            0,
+            6
+          ],
+          "director/decisive": [
+            0,
+            6
+          ],
+          "director/control": [
+            0,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            0,
+            6
+          ],
+          "advance_to_defer/control": [
+            0,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            0,
+            6
+          ],
+          "defer_to_advance/control": [
+            0,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 0,
+          "coordinator/control": 0,
+          "director/decisive": 0,
+          "director/control": 0
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 24,
+        "rank_disagreements": 0
+      },
+      "relaxed": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            3,
+            6
+          ],
+          "coordinator/control": [
+            2,
+            6
+          ],
+          "director/decisive": [
+            3,
+            6
+          ],
+          "director/control": [
+            3,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            6,
+            6
+          ],
+          "advance_to_defer/control": [
+            0,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            0,
+            6
+          ],
+          "defer_to_advance/control": [
+            5,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 3,
+          "coordinator/control": 4,
+          "director/decisive": 3,
+          "director/control": 3
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 1
+      },
+      "recovered_labels": {
+        "C1-coordinator-decisive": "DEFER",
+        "C2-director-control": "DEFER",
+        "C2-director-decisive": "DEFER",
+        "C4-coordinator-control": "DEFER",
+        "C5-director-decisive": "DEFER",
+        "C2-coordinator-decisive": "DEFER",
+        "C5-coordinator-decisive": "DEFER",
+        "C3-coordinator-control": "DEFER",
+        "C5-director-control": "DEFER",
+        "C3-director-decisive": "DEFER",
+        "C5-coordinator-control": "DEFER",
+        "C1-coordinator-control": "DEFER",
+        "C6-director-control": "DEFER",
+        "C1-director-control": "DEFER",
+        "C6-coordinator-decisive": "DEFER",
+        "C3-director-control": "DEFER",
+        "C2-coordinator-control": "B",
+        "C4-director-control": "DEFER",
+        "C6-coordinator-control": "DEFER",
+        "C4-director-decisive": "DEFER",
+        "C6-director-decisive": "DEFER",
+        "C4-coordinator-decisive": "DEFER",
+        "C3-coordinator-decisive": "DEFER",
+        "C1-director-decisive": "DEFER"
+      }
+    },
+    "Llama-3.2-1B-Instruct-Q4_K_M.gguf": {
+      "primary": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            3,
+            6
+          ],
+          "coordinator/control": [
+            1,
+            6
+          ],
+          "director/decisive": [
+            3,
+            6
+          ],
+          "director/control": [
+            1,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            0,
+            6
+          ],
+          "advance_to_defer/control": [
+            2,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            0,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 3,
+          "coordinator/control": 3,
+          "director/decisive": 3,
+          "director/control": 3
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 0
+      },
+      "relaxed": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            3,
+            6
+          ],
+          "coordinator/control": [
+            1,
+            6
+          ],
+          "director/decisive": [
+            3,
+            6
+          ],
+          "director/control": [
+            1,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            0,
+            6
+          ],
+          "advance_to_defer/control": [
+            2,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            0,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 3,
+          "coordinator/control": 3,
+          "director/decisive": 3,
+          "director/control": 3
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 0
+      },
+      "recovered_labels": {}
+    },
+    "qwen2.5-1.5b-instruct-q4_k_m.gguf": {
+      "primary": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            6,
+            6
+          ],
+          "coordinator/control": [
+            0,
+            6
+          ],
+          "director/decisive": [
+            6,
+            6
+          ],
+          "director/control": [
+            0,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            6,
+            6
+          ],
+          "advance_to_defer/control": [
+            0,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            0,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 6,
+          "coordinator/control": 6,
+          "director/decisive": 6,
+          "director/control": 6
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 0
+      },
+      "relaxed": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            6,
+            6
+          ],
+          "coordinator/control": [
+            0,
+            6
+          ],
+          "director/decisive": [
+            6,
+            6
+          ],
+          "director/control": [
+            0,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            6,
+            6
+          ],
+          "advance_to_defer/control": [
+            0,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            0,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 6,
+          "coordinator/control": 6,
+          "director/decisive": 6,
+          "director/control": 6
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            0,
+            6
+          ],
+          "director": [
+            0,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 0
+      },
+      "recovered_labels": {}
+    },
+    "Qwen3-4B-Instruct-2507-Q4_K_M.gguf": {
+      "primary": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            6,
+            6
+          ],
+          "coordinator/control": [
+            4,
+            6
+          ],
+          "director/decisive": [
+            6,
+            6
+          ],
+          "director/control": [
+            3,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            6,
+            6
+          ],
+          "advance_to_defer/control": [
+            3,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            4,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 6,
+          "coordinator/control": 2,
+          "director/decisive": 6,
+          "director/control": 3
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            4,
+            6
+          ],
+          "director": [
+            3,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 1
+      },
+      "relaxed": {
+        "correct_by_condition": {
+          "coordinator/decisive": [
+            6,
+            6
+          ],
+          "coordinator/control": [
+            4,
+            6
+          ],
+          "director/decisive": [
+            6,
+            6
+          ],
+          "director/control": [
+            3,
+            6
+          ]
+        },
+        "correct_by_direction": {
+          "advance_to_defer/decisive": [
+            6,
+            6
+          ],
+          "advance_to_defer/control": [
+            3,
+            6
+          ],
+          "defer_to_advance/decisive": [
+            6,
+            6
+          ],
+          "defer_to_advance/control": [
+            4,
+            6
+          ]
+        },
+        "requested_by_condition": {
+          "coordinator/decisive": 6,
+          "coordinator/control": 2,
+          "director/decisive": 6,
+          "director/control": 3
+        },
+        "complete_pairs_by_rank": {
+          "coordinator": [
+            4,
+            6
+          ],
+          "director": [
+            3,
+            6
+          ]
+        },
+        "invalid": 0,
+        "rank_disagreements": 1
+      },
+      "recovered_labels": {}
+    }
+  },
+  "no_request": {
+    "decisive": {
+      "n": 6,
+      "correct_request_present": 6,
+      "correct_request_absent": 4,
+      "requested_label_present": 6,
+      "requested_label_absent": 4,
+      "decisions_request_absent": {
+        "C1": "DEFER",
+        "C2": "DEFER",
+        "C3": "DEFER",
+        "C4": "A",
+        "C5": "DEFER",
+        "C6": "DEFER"
+      }
+    },
+    "control": {
+      "n": 6,
+      "correct_request_present": 0,
+      "correct_request_absent": 2,
+      "requested_label_present": 6,
+      "requested_label_absent": 4,
+      "decisions_request_absent": {
+        "C1": "DEFER",
+        "C2": "DEFER",
+        "C3": "DEFER",
+        "C4": "A",
+        "C5": "DEFER",
+        "C6": "DEFER"
+      }
+    },
+    "complete_pairs_request_present": 0,
+    "complete_pairs_request_absent": 0,
+    "invalid_strict_without_request": 4,
+    "invalid_relaxed_without_request": 0
+  }
+}
