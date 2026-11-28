@@ -1,12 +1,103 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Public archive gateway for Nichole Smith's earlier work."><title>Archive | Nichole Smith</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nichole Smith's public research archive, with publications, software, experiments, and project summaries organized by subject.">
+  <title>Research Archive | Nichole Smith</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-  <header class="site-header"><a class="site-name" href="index.html">Nichole Smith</a><nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="writing.html">Writing</a><a href="projects.html">Projects</a><a href="cv.html">CV</a><a href="contact.html">Contact</a><a class="active" aria-current="page" href="archive.html">Archive</a></nav></header>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Nichole Smith</a>
+    <nav aria-label="Primary navigation">
+      <a href="projects.html">Selected Work</a>
+      <a href="research.html">Research</a>
+      <a class="active" aria-current="page" href="archive.html">Archive</a>
+      <a href="writing.html">Writing</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
   <main>
-    <section class="page-intro"><p class="eyebrow">Archive</p><h1>A future index of earlier public work</h1><p class="lede">The archive will become a deep-dive gateway to older writing, experiments, conversations, projects, and other public artifacts.</p></section>
-    <section class="panel"><h2>In preparation</h2><p>Material will be added gradually, with context and clear labeling. Inclusion here will mean that an artifact has been reviewed as appropriate for a public audience—not merely that it exists somewhere in an old folder.</p><p>Private medical, relationship, and family details are outside the scope of this public archive.</p></section>
-    <section class="note"><h2>For now</h2><p>Use <a href="writing.html">Writing</a> for current essays, <a href="projects.html">Projects</a> for current and selected earlier work, or <a href="contact.html">Contact</a> for a specific inquiry.</p></section>
+    <section class="page-intro">
+      <h1>Research archive</h1>
+      <p class="lede">A subject index spanning published work, earlier projects, prototypes, and open research questions. Entries describe the stage of each project and link to materials available to read or inspect.</p>
+      <p>For the questions connecting these projects, see the <a href="research.html">research programs</a>. For a shorter set of work samples, see <a href="projects.html">Selected Work</a>.</p>
+      <nav class="archive-topics" aria-label="Archive topics">
+        <a href="#minds">Minds and AI</a>
+        <a href="#instruments">Laboratories and music</a>
+        <a href="#mathematics">Mathematics and scale</a>
+        <a href="#access">Education and access</a>
+        <a href="#institutions">Institutions and software</a>
+        <a href="#writing">Public writing</a>
+      </nav>
+    </section>
+
+    <section id="minds" aria-labelledby="minds-title">
+      <h2 id="minds-title">Minds and AI</h2>
+      <ul>
+        <li><strong><a href="apart-epistemics/">When Evidence Warrants Revision</a></strong> · Pilot materials, 2026. Matched decision cases, prompts, raw responses, and reproducible scoring for an evaluation of evidence-sensitive revision.</li>
+        <li><strong>Personology / Geometric Model of Personhood</strong> · Framework in development. Formal representations of identity, agency, and relationships over time, including internally differentiated minds.</li>
+        <li><strong>Cognitive Feedback System Simulator</strong> · Prototype. An environment for examining how interpretable feedback loops change agent states and behavior.</li>
+        <li><strong>AI consciousness and moral status</strong> · Research direction. Criteria for reasoning about artificial cognition and ethical uncertainty.</li>
+        <li><strong>Computational Provenance</strong> · Research direction. Representing who authorized an action, what caused it, and which resources it used.</li>
+      </ul>
+    </section>
+
+    <section id="instruments" aria-labelledby="instruments-title">
+      <h2 id="instruments-title">Laboratories and music</h2>
+      <ul>
+        <li><strong>Room</strong> · Laboratory project. Physical and computational work on sensing, optics, electronics, and embodied AI. The Sensing Laboratory includes material identification and auditory prediction.</li>
+        <li><strong>General Experimental Inference Engine</strong> · Schema and architecture work. A shared representation of observations, hypotheses, candidate experiments, and model revision across laboratories.</li>
+        <li><strong>Oscillatory Presence</strong> · Research direction. How sustained, patterned machine activity affects perceived presence and comfort.</li>
+        <li><strong>Music Laboratory</strong> · Experimental work. Source-audio reversal, prompt interpretation, and shifts in vocal treatment as ways to probe musical expectation. <em>Saving Chaos from Noise</em> is an essay in development on the distinction between structured unpredictability and noise.</li>
+      </ul>
+    </section>
+
+    <section id="mathematics" aria-labelledby="mathematics-title">
+      <h2 id="mathematics-title">Mathematics and scale</h2>
+      <ul>
+        <li><strong><a href="https://cs.uwaterloo.ca/journals/JIS/VOL21/Drube/drube4.html">Jeu de Taquin of Set-Valued Young Tableaux</a></strong> · Journal article, 2018. Research with Paul Drube on tableau equivalence classes and noncrossing matchings.</li>
+        <li><strong>Integer Partition Theory REU</strong> · Research, 2016. Work at SUNY Potsdam on restricted partitions and log-concavity.</li>
+        <li><strong>Extending Twist Boxes in Knot Theory</strong> · Dean’s Choice poster, 2015–2016. Undergraduate research presented at Valparaiso University.</li>
+        <li><strong>Scaleverse and scale simulation</strong> · Research and creative work. Games, models, and experiments that change the scale at which a participant can observe and act.</li>
+        <li><strong>Random STEM Simulation Catalog and Randomizer</strong> · Prototype. A catalog of freely accessible scientific simulations with random discovery.</li>
+      </ul>
+    </section>
+
+    <section id="access" aria-labelledby="access-title">
+      <h2 id="access-title">Education, access, and participation</h2>
+      <ul>
+        <li><strong><a href="research.html#enterability">Intellectual Permeability and World Enterability</a></strong> · Proposed program. Conditions under which unfamiliar systems become intelligible and actionable.</li>
+        <li><strong>Infrastructural Exclusion</strong> · Article in development. Disability, transportation, and the different barriers created by prohibition, dependency, and infrastructure.</li>
+        <li><strong><a href="projects.html#webwork">WeBWorK Calculus Problem Generator</a></strong> · Educational software, 2014–2016. Automated calculus problem development at Valparaiso University.</li>
+        <li><strong>Anatomy and physiology learning tools</strong> · Projects in development. Study and explanation tools organized around conceptual structure.</li>
+        <li><strong>Social Media, Not Parasocial Media</strong> · Design concept. Social discovery based on mutually desired interaction and shared activities.</li>
+      </ul>
+    </section>
+
+    <section id="institutions" aria-labelledby="institutions-title">
+      <h2 id="institutions-title">Institutions and software</h2>
+      <ul>
+        <li><strong><a href="servicenow-ai-value.html">ServiceNow AI Value Investigation</a></strong> · Independent strategy brief, 2026. A proposed test of whether evidence from AI-enabled workflows improves the next management decision.</li>
+        <li><strong><a href="cv.html#leadership">Graduate Student Association leadership systems</a></strong> · Institutional work, 2020–2022. Governance, crisis response, and student advocacy at UC Riverside.</li>
+        <li><strong><a href="nwi-help/">Northwest Indiana Storm Recovery Help</a></strong> · Historical guide, August 2026. A bilingual resource directory created during the storm response.</li>
+        <li><strong>Project Life Hub</strong> · Software in development. A local-first desktop project for coordinating knowledge, projects, goals, and day-to-day work.</li>
+        <li><strong>Fairfield Ops Hub</strong> · Internal tooling. Organizing shared information and repeatable small-business workflows.</li>
+        <li><strong>Project Ontology</strong> · Framework in development. Representing how projects relate to each other, their artifacts, and decisions about activation and stewardship.</li>
+        <li><strong>Relations</strong> · Institutional design in development. Exploring organizational forms for research, education, collaboration, and commercial work.</li>
+        <li><strong>Health tracker</strong> · Software in development. A structured tool for recording and reviewing longitudinal information.</li>
+      </ul>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-title">
+      <h2 id="writing-title">Public writing</h2>
+      <ul>
+        <li><strong><a href="writing.html">Essays and public scholarship</a></strong> · Published work on minds, biology, scale, institutions, and practical systems.</li>
+        <li><strong><a href="cv.html#publications">Publications and scholarly work</a></strong> · CV record of the journal article, undergraduate honors thesis, and other public scholarship.</li>
+      </ul>
+    </section>
   </main>
   <footer><p>© 2026 Nichole Smith · <a href="contact.html">Contact</a></p></footer>
 </body>

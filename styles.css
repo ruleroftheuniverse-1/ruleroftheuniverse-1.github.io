@@ -41,6 +41,8 @@ nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem 1re
 nav a { color: var(--muted); font-size: .9rem; text-decoration: none; }
 nav a:hover, nav a.active { color: var(--accent); }
 nav a.active { text-decoration: underline; }
+.archive-topics { justify-content: flex-start; margin-top: 1.5rem; }
+.archive-topics a { color: var(--accent-2); text-decoration: underline; }
 
 main { width: min(calc(100% - 2rem), 64rem); margin: 0 auto; padding: 4rem 0 5rem; }
 section { margin-bottom: 4rem; }
