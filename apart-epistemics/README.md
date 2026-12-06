@@ -40,6 +40,4 @@ python study.py run /path/to/qwen2.5-1.5b-instruct-q4_k_m.gguf repeated-no-reque
 
 The 4B run used five CPU threads. The other runs used two. Outputs and scores can differ across hardware and runtime builds. The primary score evaluates the first line and counts unrecognized formats as errors. The post hoc audit also accepts explicitly named choices where the explanation follows inline or the response begins by echoing the instruction. The case text and labels are fixed in both scoring passes.
 
-## Review before submitting
 
-Read the report in the editable DOCX and update the author information and LLM usage statement to reflect your role. Check a subtle case from each family and personally verify what qualifies the candidate. A short human-authored interpretation of one matched contrast would add something this draft cannot supply. The scanner example and the audit of shared clocks are good starting points for checking both directions of the logic. Use `independent-check.txt` to try the two scanner branches in fresh chats. Export the revised document as a PDF, then use the sprint page’s **Submit your project** form. The code and data archive is optional supporting material.
